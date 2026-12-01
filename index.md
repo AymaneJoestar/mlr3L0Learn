@@ -61,7 +61,7 @@ vignette("benchmark", package = "mlr3L0Learn")
 ## Related work
 
 - [Course projects
-  wiki](https://github.com/tdhock/2026-01-aa-grande-echelle/wiki/projets)
+  wiki](https://github.com/tdhock/2026-08-aa-grande-echelle/wiki/projets)
 - [L0Learn](https://github.com/hazimehh/L0Learn), the package used for
   training and prediction
 - [mlr3extralearners](https://github.com/mlr-org/mlr3extralearners),
